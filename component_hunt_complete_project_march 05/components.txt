@@ -1,0 +1,25 @@
+
+Website Selected: Amazon
+
+Main Components
+Header
+Navigation Bar
+Banner Section
+Product Section
+Footer
+
+Sub Components
+Logo
+Search Bar
+Account Menu
+Cart Icon
+Category Links
+Banner Slider
+Product Card
+Product Image
+Product Title
+Product Rating
+Product Price
+Add To Cart Button
+Footer Links
+Company Info
